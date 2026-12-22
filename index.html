@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Adam Gomułka</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adam Gomułka, PhD student in cosmology at the University of Warsaw. Axions, the cosmic microwave background and baryon acoustic oscillations.">
+<style>
+/* latin-ext */
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/alegreya-sans-400-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(fonts/alegreya-sans-400-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/alegreya-sans-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(fonts/alegreya-sans-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Brygada 1918';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/brygada-1918-400-700-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Brygada 1918';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/brygada-1918-400-700-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Brygada 1918 is a revived Polish typeface from the interwar years. */
+:root{
+  color-scheme:light dark;
+  --ground:light-dark(#ffffff,#101010);
+  --paper:light-dark(#ffffff,#101010);
+  --ink:light-dark(#111111,#f4f4f2);
+  --soft:light-dark(#555555,#b5b5b2);
+  --deep:light-dark(#111111,#262626);
+  --cream:#ffffff;
+  --hot:light-dark(#d13412,#ff8152);
+  --field:light-dark(#ffb27a,#9a3f1a);
+  --accent:#ff7a40;
+  --well:#000000;
+  --onfield:light-dark(#111111,#ffffff);
+  --display:"Brygada 1918",Georgia,serif;
+  --body:"Alegreya Sans","Helvetica Neue",Arial,sans-serif;
+  --gutter:max(clamp(20px,5vw,80px),calc(50vw - 620px));
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:19.5px/1.5 var(--body);font-variant-numeric:lining-nums;overflow-x:clip;accent-color:var(--hot);caret-color:var(--hot)}
+::selection{background:var(--deep);color:var(--cream)}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+h1,h2,h3{font-family:var(--display);font-weight:650;line-height:1.04;letter-spacing:-.018em;text-wrap:balance}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.22em;text-decoration-color:var(--hot)}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:2px}
+button{font:inherit;color:inherit;cursor:pointer}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--paper);padding:10px 14px;z-index:9}
+
+/* Opening: the ground is plain, the hills are the power spectrum */
+.open{position:relative;background:var(--ground);height:clamp(600px,calc(100svh - 152px),860px);overflow:hidden}
+.open canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:ew-resize}
+nav{position:relative;z-index:2;display:flex;justify-content:flex-end;gap:clamp(14px,2.4vw,34px);padding:18px var(--gutter);pointer-events:none}
+nav a{pointer-events:auto;padding:10px 0;text-decoration:none;font-weight:700;font-size:19px}
+nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.who{position:relative;z-index:2;padding:clamp(8px,4vh,52px) var(--gutter) 0;pointer-events:none}
+.who a{pointer-events:auto}
+h1{font-size:clamp(3.3rem,7.4vw,6rem);line-height:.9;letter-spacing:-.03em}
+.who p{max-width:25em;margin-top:clamp(18px,3vh,30px);font-size:clamp(1.25rem,1.65vw,1.5rem);line-height:1.5}
+
+.dial{background:var(--deep);color:var(--cream);padding-bottom:22px}
+.dial{overflow-x:clip}
+.dial input{-webkit-appearance:none;appearance:none;display:block;width:calc(100% + 28px);height:44px;margin:0 -14px;background:none;cursor:ew-resize}
+.dial input::-webkit-slider-runnable-track{height:44px;background:none}
+.dial input::-moz-range-track{height:44px;background:none}
+.dial input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:8px;border-radius:50%;background:var(--accent);border:4px solid var(--deep);box-shadow:0 0 0 2px var(--cream)}
+.dial input::-moz-range-thumb{box-sizing:border-box;width:28px;height:28px;border-radius:50%;background:var(--accent);border:4px solid var(--deep);box-shadow:0 0 0 2px var(--cream)}
+.dial input:focus-visible{outline-offset:-4px;outline-color:var(--accent)}
+.dial .deg{position:relative;height:24px;padding:0;margin-top:-4px;font-size:17.5px;font-weight:700}
+.dial .deg i{position:absolute;font-style:normal;transform:translateX(-50%);white-space:nowrap}
+.dial .say{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 32px;padding:12px var(--gutter) 0}
+.dial p{max-width:66ch;font-size:18.5px;line-height:1.5}
+.dial output{font-weight:700;font-variant-numeric:lining-nums tabular-nums;color:#fff}
+.dial span{display:flex;gap:10px;flex:none}
+.dial button{min-height:44px;padding:0 16px;background:none;border:1.5px solid var(--cream);border-radius:22px;font-weight:700;font-size:17.5px}
+.dial button:hover{background:var(--cream);color:var(--deep)}
+
+section{padding:clamp(64px,9vw,128px) var(--gutter)}
+.wrap{max-width:1240px;margin-inline:auto}
+h2{font-size:clamp(2.1rem,4.3vw,3.5rem)}
+
+.why{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:start}
+.why p+p{margin-top:1.1em}
+.why p{max-width:62ch}
+
+figure{margin-top:clamp(48px,7vw,88px)}
+figure h3{font-size:clamp(1.5rem,2.4vw,2rem);max-width:26em}
+.pick{display:flex;flex-wrap:wrap;gap:4px 26px;margin:22px 0 0;border-bottom:1.5px solid var(--ink)}
+.pick button{background:none;border:0;padding:12px 0 10px;min-height:44px;color:var(--soft);font-weight:700;border-bottom:5px solid transparent;margin-bottom:-1.5px}
+.pick button:hover{color:var(--ink)}
+.pick button[aria-pressed=true]{color:var(--ink);border-color:var(--hot)}
+#says{min-height:3.2em;max-width:66ch;margin:20px 0 26px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+sup{font-size:.7em;line-height:0}
+svg text{font:17.5px var(--body);font-variant-numeric:lining-nums;fill:var(--ink)}
+svg .b{font-weight:700}
+svg .halo{paint-order:stroke;stroke:var(--paper);stroke-width:5px;stroke-linejoin:round}
+figcaption{margin-top:18px;max-width:78ch;font-size:17.5px;color:var(--soft)}
+
+.papers{background:var(--deep);color:var(--cream)}
+.papers .wrap{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:end}
+.papers ::selection{background:var(--accent);color:var(--deep)}
+.papers a{text-decoration-color:var(--accent)}
+.papers h2 a{text-decoration:none}
+.papers h2 a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--accent)}
+.papers p{margin-top:22px;max-width:60ch}
+.papers ul{list-style:none;border-top:1.5px solid var(--cream)}
+.papers li{border-bottom:1px solid color-mix(in srgb,var(--cream) 33%,transparent)}
+.papers li>*{display:flex;justify-content:space-between;gap:16px;width:100%;min-height:52px;align-items:center;background:none;border:0;padding:0;font-weight:700;text-align:left;text-decoration:none}
+.papers li>*:hover{color:#fff}
+.papers li span{font-weight:400;text-align:right;overflow-wrap:anywhere}
+#bib{margin-top:26px;font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;white-space:pre;overflow-x:auto;grid-column:1/-1;background:var(--well);padding:18px 20px;border-radius:6px}
+#bib[hidden]{display:none}
+
+
+.talks .lead{max-width:60ch;margin-top:20px}
+.talks ul{list-style:none;margin-top:clamp(32px,5vw,60px)}
+.talks li{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(0,1.1fr) minmax(0,1fr);gap:4px 32px;align-items:baseline;padding:20px 0;border-top:1.5px solid var(--ink)}
+.talks li b{font:600 clamp(1.45rem,2.7vw,2.2rem)/1.12 var(--display);letter-spacing:-.012em}
+.talks li span:last-child{text-align:right}
+.talks .also{padding-top:22px;border-top:1.5px solid var(--ink);max-width:none}
+
+.talks{padding-bottom:0}
+.end .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(48px,7vw,112px)}
+.end h2+p{margin-top:20px}
+.end p{max-width:52ch}
+.mail{display:inline-block;margin-top:20px;font:600 clamp(1.25rem,2.3vw,1.8rem)/1.2 var(--display);overflow-wrap:anywhere}
+address{font-style:normal;margin-top:18px}
+footer{background:var(--field);color:var(--onfield);padding:clamp(36px,5vw,60px) var(--gutter)}
+footer p{max-width:78ch;font-size:18px}
+footer a{text-decoration-color:currentColor}
+
+@media(min-width:601px) and (max-width:1180px){.who p{max-width:15.5em}}
+@media(max-width:820px){
+  .why,.papers .wrap,.end .wrap{grid-template-columns:minmax(0,1fr)}
+  .talks li{grid-template-columns:minmax(0,1fr) auto}
+  .talks li b{grid-column:1/-1}
+}
+@media(max-width:600px){
+  body{font-size:18.5px}
+  nav{justify-content:space-between;gap:8px}
+  nav a{font-size:17.5px}
+  .open{height:clamp(590px,calc(100svh - 60px),720px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.dial,nav,.pick{display:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#research">Skip to research</a>
+<header>
+  <div class="open" id="open">
+    <canvas id="sky" role="img" aria-label="A landscape whose ridge is the power spectrum of the cosmic microwave background, filled with a simulated patch of microwave sky."></canvas>
+    <nav aria-label="Main"><a href="#research">Research</a><a href="#paper">Paper</a><a href="#talks">Talks</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a></nav>
+    <div class="who">
+      <h1>Adam<br>Gomułka</h1>
+      <p>PhD student in cosmology at the University of Warsaw. I&nbsp;study what the oldest light in the universe can tell us about axions.</p>
+    </div>
+  </div>
+  <div class="dial">
+    <input type="range" id="ell" min="0" max="1000" value="668" aria-label="Angular scale to show" aria-describedby="how">
+    <div class="deg" id="deg" aria-hidden="true"></div>
+    <div class="say">
+      <p id="how"><output id="read" for="ell">Every angular scale at once.</output> <span id="hint" style="display:inline">The ridge is the power spectrum of the cosmic microwave background, and the hills hold a sky simulated from it. Drag to see one scale at a time.</span></p>
+      <span><button type="button" id="all">Show every scale</button><button type="button" id="new">Draw a new sky</button></span>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="research"><div class="wrap">
+  <div class="why">
+    <h2>Looking for axions that the early universe could have made</h2>
+    <div>
+      <p>Axions are hypothetical light particles that appear in many extensions of the Standard Model. If they interact with leptons, collisions and decays in the hot early universe would have produced them, and they would have left a mark on the cosmic microwave background and on the distribution of galaxies.</p>
+      <p>With Marcin Badziak, Maxim Laletin and Krzysztof Szafrański, I used Planck and DESI data to limit how strong those interactions can be. Most earlier studies focused on axions so light that they behave like radiation. We included the axion mass and solved the full Boltzmann equations for how the axions' momenta are distributed. For masses above 0.1 eV, the limits become substantially stronger.</p>
+    </div>
+  </div>
+
+  <figure>
+    <h3 id="ft">How strongly axions of different mass may still couple to leptons</h3>
+    <div class="pick" id="pick" role="group" aria-label="Choose an interaction"></div>
+    <p id="says" aria-live="polite"></p>
+    <svg id="plot" role="img" aria-labelledby="ft"></svg>
+    <figcaption>95% C.L. limits, redrawn from Figures 2 and 3 of <a href="https://arxiv.org/abs/2511.14864">the paper</a>. A larger <i>f</i> / |<i>C</i>| means a weaker interaction. In the hatched corner, an approximate limit on warm dark matter also applies.</figcaption>
+  </figure>
+</div></section>
+
+<section class="papers" id="paper"><div class="wrap">
+  <div>
+    <h2><a href="https://doi.org/10.1016/j.dark.2026.102335">Improved cosmological constraints on axion-lepton interactions</a></h2>
+    <p>Marcin Badziak, Adam Gomułka, Maxim Laletin and Krzysztof Szafrański. Physics of the Dark Universe 52, 102335 (2026).</p>
+  </div>
+  <ul>
+    <li><a href="https://arxiv.org/abs/2511.14864">arXiv <span>2511.14864</span></a></li>
+    <li><a href="https://doi.org/10.1016/j.dark.2026.102335">Journal <span>Phys. Dark Univ.</span></a></li>
+    <li><button type="button" id="cite" aria-expanded="false" aria-controls="bib">Cite <span id="cited">Show BibTeX</span></button></li>
+  </ul>
+  <pre id="bib" tabindex="0" hidden>@article{Badziak:2025mkt,
+  author        = {Badziak, Marcin and Gomu{\l}ka, Adam and Laletin, Maxim and Szafra{\'n}ski, Krzysztof},
+  title         = {Improved cosmological constraints on axion-lepton interactions},
+  journal       = {Phys. Dark Univ.},
+  volume        = {52},
+  pages         = {102335},
+  year          = {2026},
+  doi           = {10.1016/j.dark.2026.102335},
+  eprint        = {2511.14864},
+  archivePrefix = {arXiv}
+}</pre>
+</div></section>
+
+<section class="talks" id="talks"><div class="wrap">
+  <h2>Talks and posters</h2>
+  <p class="lead">All of these were about the axion-lepton paper.</p>
+  <ul>
+    <li><b>Tonale Winter School on Cosmology</b><span>Passo del Tonale, Italy</span><span>Poster, Nov 2026</span></li>
+    <li><b><a href="https://indico.global/event/15863/contributions/155828/">COSMO-26</a></b><span>Leiden, Netherlands</span><span>Talk, Aug 2026</span></li>
+    <li><b><a href="https://www.fuw.edu.pl/~misiak/Seminarium.TCEiK.2025-26/260521.pdf">Elementary Particle Theory and Cosmology seminar</a></b><span>Warsaw, Poland</span><span>Seminar, May 2026</span></li>
+    <li><b><a href="https://indico.ipmu.jp/event/467/contributions/8859/contribution.pdf">Axions in Japan</a></b><span>Kashiwa, Japan</span><span>Talk, Nov 2025</span></li>
+  </ul>
+  <p class="also">Schools attended: GGI Advanced School on Precision Cosmology and Dark Matter, Florence, 2025. ICTP Summer School on Particle Physics, Trieste, 2025.</p>
+</div></section>
+
+<section class="end"><div class="wrap">
+  <div id="teaching">
+    <h2>Teaching</h2>
+    <p>This winter semester (2026/27) I teach classes in Electrodynamics at the Faculty of Physics.</p>
+  </div>
+  <div id="contact">
+    <h2>Contact</h2>
+    <a class="mail" href="mailto:Adam.Gomulka@fuw.edu.pl">Adam.Gomulka@fuw.edu.pl</a>
+    <address>Institute of Theoretical Physics<br>Faculty of Physics, University of Warsaw<br>ul. Pasteura 5, 02-093 Warsaw, Poland</address>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><p>About the picture: your browser draws the sky at the top as a random field that follows the lensed temperature spectrum of the standard cosmological model, computed with <a href="https://github.com/lesgourg/class_public">CLASS</a> for the <a href="https://arxiv.org/abs/1807.06209">Planck 2018</a> parameters. It is a simulation, not a map of the real sky. The patch is 32° wide on a large screen.</p></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+/* ---------- the sky ---------- */
+// lensed D_ell^TT in microkelvin^2 from CLASS, Planck 2018 best-fit LCDM (1807.06209, Table 2)
+const DL=[[2,1022],[3,968],[4,916],[5,878],[6,851],[7,834],[8,824],[9,820],[10,819],[11,822],[12,826],[13,832],[14,840],[15,850],[16,860],[17,871],[18,882],[19,894],[20,907],[21,921],[22,934],[23,948],[24,963],[25,978],[27,1008],[28,1024],[29,1040],[30,1056],[31,1073],[33,1107],[34,1124],[36,1159],[37,1176],[39,1212],[41,1249],[42,1268],[44,1306],[46,1344],[48,1383],[50,1423],[52,1464],[55,1527],[57,1569],[60,1635],[62,1680],[65,1748],[68,1819],[71,1891],[74,1966],[77,2043],[80,2122],[84,2230],[87,2314],[91,2429],[95,2548],[99,2670],[103,2796],[108,2957],[113,3122],[117,3257],[123,3462],[128,3634],[133,3808],[139,4014],[145,4219],[152,4450],[158,4641],[165,4852],[172,5046],[180,5244],[187,5393],[196,5548],[204,5648],[213,5714],[222,5729],[232,5688],[242,5585],[252,5424],[263,5188],[275,4871],[287,4506],[299,4111],[312,3670],[325,3237],[340,2776],[354,2405],[370,2071],[386,1849],[403,1735],[420,1736],[438,1836],[457,2014],[477,2229],[498,2430],[519,2559],[542,2589],[565,2505],[590,2319],[616,2088],[642,1897],[670,1805],[699,1863],[729,2055],[761,2314],[794,2506],[829,2516],[865,2286],[902,1879],[941,1434],[982,1124],[1025,1045],[1069,1138],[1116,1236],[1164,1186],[1214,988],[1267,782],[1322,722],[1379,786],[1439,811],[1502,682],[1567,489],[1635,390],[1706,395],[1780,376],[1857,291],[1938,234],[2022,230],[2109,201],[2201,142],[2296,115],[2396,104],[2500,78]];
+const lx=l=>Math.log(l/2)/Math.log(1250), xl=x=>2*Math.exp(x*Math.log(1250));
+const Dl=l=>{ if(l<=2)return DL[0][1]; if(l>=2500)return 0; let a=0,b=DL.length-1; while(b-a>1){const m=a+b>>1; DL[m][0]<=l?a=m:b=m}
+  const u=i=>Math.log(DL[i][0]), y=i=>DL[i][1], h=u(b)-u(a), t=(Math.log(l)-u(a))/h, s=i=>i<1||i>DL.length-2?(y(b)-y(a))/h:(y(i+1)-y(i-1))/(u(i+1)-u(i-1));
+  return (1+2*t)*(1-t)**2*y(a)+t*(1-t)**2*h*s(a)+t*t*(3-2*t)*y(b)+t*t*(t-1)*h*s(b) };
+$('deg').innerHTML=[10,3,1,.3,.1].map(d=>`<i style="left:${(lx(180/d)*100).toFixed(2)}%">${d}°</i>`).join('');
+const DEG=32, KX=256, KY=128, dl=360/DEG;           // patch is 32 by 16 degrees
+let seed=7, re0,im0,lk;
+const rnd=()=>{seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+function modes(){
+  re0=new Float32Array(4*KX*KY); im0=new Float32Array(4*KX*KY); lk=new Float32Array(4*KX*KY);
+  const area=(DEG*Math.PI/180)**2/2;
+  for(let j=-KY;j<KY;j++)for(let i=-KX;i<KX;i++){
+    const l=Math.hypot(i*dl,2*j*dl), n=(j+KY)*2*KX+i+KX; lk[n]=l;
+    const r=Math.sqrt(-2*Math.log(1-rnd())), p=2*Math.PI*rnd();
+    if(l<2||l>2499)continue;
+    const s=Math.sqrt(2*Math.PI*Dl(l)/(l*(l+1))/area); re0[n]=s*r*Math.cos(p); im0[n]=s*r*Math.sin(p);
+  }
+}
+const tw={};
+function fft(re,im,o,st,n){
+  const T=tw[n]||(tw[n]=(()=>{const c=new Float32Array(n/2),s=new Float32Array(n/2);for(let i=0;i<n/2;i++){c[i]=Math.cos(2*Math.PI*i/n);s[i]=Math.sin(2*Math.PI*i/n)}return[c,s]})());
+  for(let i=1,j=0;i<n;i++){let b=n>>1;for(;j&b;b>>=1)j^=b;j^=b;if(i<j){const a=o+i*st,c=o+j*st;let t=re[a];re[a]=re[c];re[c]=t;t=im[a];im[a]=im[c];im[c]=t}}
+  for(let len=2;len<=n;len<<=1){const h=len>>1,q=n/len;for(let i=0;i<n;i+=len)for(let k=0;k<h;k++){
+    const c=T[0][k*q],s=T[1][k*q],a=o+(i+k)*st,b=o+(i+k+h)*st,x=re[b]*c-im[b]*s,y=re[b]*s+im[b]*c;re[b]=re[a]-x;im[b]=im[a]-y;re[a]+=x;im[a]+=y}}
+}
+// cold to hot, after the colour scale of the published Planck maps
+const stops=[[-1,0,24,150],[-.62,0,88,214],[-.28,84,178,235],[0,255,237,217],[.3,255,180,40],[.62,250,82,10],[1,112,0,8]];
+const lut=new Uint8ClampedArray(1024); for(let i=0;i<256;i++){const v=i/127.5-1;let k=0;while(k<stops.length-2&&stops[k+1][0]<v)k++;const a=stops[k],b=stops[k+1],t=(v-a[0])/(b[0]-a[0]);for(let c=1;c<4;c++)lut[i*4+c-1]=a[c]+t*(b[c]-a[c]);lut[i*4+3]=255}
+const tile=document.createElement('canvas');
+// weight(l) selects angular scales; mu is the temperature at the ends of the colour scale
+function paint(weight,mu,big){
+  const W=big?1024:512,H=W/2,re=new Float32Array(W*H),im=new Float32Array(W*H);
+  for(let j=-KY;j<KY;j++)for(let i=-KX;i<KX;i++){const n=(j+KY)*2*KX+i+KX;if(!re0[n]&&!im0[n])continue;const w=weight(lk[n]);if(w<.002)continue;const m=(j+H)%H*W+(i+W)%W;re[m]=re0[n]*w;im[m]=im0[n]*w}
+  for(let y=0;y<H;y++)if(y<KY||y>=H-KY)fft(re,im,y*W,1,W);
+  for(let x=0;x<W;x++)fft(re,im,x,W,H);
+  tile.width=W;tile.height=H;const g=tile.getContext('2d'),d=g.createImageData(W,H),p=new Uint32Array(d.data.buffer),q=new Uint32Array(lut.buffer);
+  for(let i=0;i<W*H;i++){let v=re[i]/mu*127.5+127.5|0;p[i]=q[v<0?0:v>255?255:v]}
+  g.putImageData(d,0,0);
+}
+const cv=$('sky'),box=$('open'); let band=null, fill='#fff';
+function ridge(g,w,h,top){ g.beginPath(); for(let x=0;x<=w;x++){const y=h-top*Dl(xl(x/w))/5731; x?g.lineTo(x,y):g.moveTo(x,y)} }
+// the highest peak that keeps the hills clear of the name and introduction
+function peak(w,h){
+  let top=h*.8; const o=box.getBoundingClientRect();
+  for(const e of document.querySelectorAll('.who h1,.who p')){
+    const g=document.createRange();g.selectNodeContents(e);const q=g.getBoundingClientRect(),x=Math.min(w,q.right-o.left+28),free=h-(q.bottom-o.top)-28;
+    let m=0;for(let i=0;i<=x;i+=4)m=Math.max(m,Dl(xl(i/w)));
+    top=Math.min(top,free*5731/m);
+  }
+  return Math.max(top,h*.3);
+}
+function draw(){
+  const w=box.clientWidth,h=box.clientHeight,r=Math.min(devicePixelRatio||1,2),top=peak(w,h);
+  if(cv.width!==Math.round(w*r)||cv.height!==Math.round(h*r)){cv.width=Math.round(w*r);cv.height=Math.round(h*r)}
+  const g=cv.getContext('2d');g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,w,h);
+  g.save();ridge(g,w,h,top);g.lineTo(w,h);g.lineTo(0,h);g.closePath();g.clip();
+  const tw=Math.max(w,2*top,900);g.imageSmoothingQuality='high';g.drawImage(tile,(w-tw)/2,h-tw/2,tw,tw/2);g.restore();
+  if(band){const x=lx(band)*w,y=h-top*Dl(band)/5731,ink=getComputedStyle(box).color;
+    g.strokeStyle=ink;g.lineWidth=2;g.beginPath();g.moveTo(x,h);g.lineTo(x,y-26);g.stroke();
+    g.fillStyle=getComputedStyle(box).getPropertyValue('--accent');g.beginPath();g.arc(x,y,7,0,7);g.fill();g.stroke();
+    const s=180/band, t=(s>=1?s.toFixed(s<10?1:0):s.toFixed(2))+'°';
+    g.font='700 20px "Alegreya Sans", sans-serif';g.fillStyle=ink;const m=g.measureText(t).width;g.fillText(t,Math.min(Math.max(x-m/2,8),w-m-8),y-34)}
+}
+const win=l0=>l=>Math.exp(-(Math.log(l/l0)**2)/(2*.2*.2));
+let job=0,settle=0,run=0;
+function show(){
+  cancelAnimationFrame(job);clearTimeout(settle);
+  const f=band?win(band):()=>1,mu=band?120:300;
+  job=requestAnimationFrame(()=>{paint(f,mu,false);draw()});
+  settle=setTimeout(()=>{paint(f,mu,true);draw()},180);
+}
+function pickBand(x){
+  run++; const l=Math.min(2000,Math.max(14,xl(x))); band=l; $('ell').value=Math.round(lx(l)*1000);
+  const s=180/l, t=s>=1?s.toFixed(s<10?1:0):s.toFixed(2);
+  $('read').textContent='Only spots about '+t+'° across (multipole '+Math.round(l)+').';
+  $('ell').setAttribute('aria-valuetext','about '+t+' degrees');
+  $('hint').textContent='The higher the ridge, the stronger the hot and cold spots of that size. The full Moon is about 0.5° wide.';
+  show();
+}
+$('ell').addEventListener('input',e=>pickBand(e.target.value/1000));
+let held=false; const at=e=>pickBand((e.clientX-box.getBoundingClientRect().left)/box.clientWidth);
+cv.addEventListener('pointerdown',e=>{held=true;cv.setPointerCapture(e.pointerId);at(e)});
+cv.addEventListener('pointermove',e=>{if(held)at(e)});
+for(const k of['pointerup','pointercancel'])cv.addEventListener(k,()=>held=false);
+function whole(){run++;band=null;$('read').textContent='Every angular scale at once.';$('hint').textContent=hint0;$('ell').removeAttribute('aria-valuetext');show()}
+const hint0=$('hint').textContent;
+$('all').addEventListener('click',whole);
+$('new').addEventListener('click',()=>{seed=Math.random()*2**31|0;modes();band?show():focusIn()});
+// one authored moment: the sky sharpens from its broadest spots to its finest
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+function focusIn(){
+  const id=++run; if(still.matches||document.hidden){show();return}
+  const t0=performance.now();
+  const step=t=>{ if(id!==run)return; const u=Math.min(1,(t-t0)/2200), cut=25*Math.exp((1-(1-u)**3)*Math.log(120));
+    if(u>=1){show();return}
+    paint(l=>1/(1+(l/cut)**6),300-150*(1-u),false);draw();requestAnimationFrame(step) };
+  requestAnimationFrame(step);
+}
+modes();paint(()=>1,300,true);draw();focusIn();
+const skyRO=new ResizeObserver(draw);skyRO.observe(box);
+const theme=new MutationObserver(draw);document.fonts?.ready.then(draw);theme.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','data-palette']});
+matchMedia('(prefers-color-scheme:dark)').addEventListener('change',draw);
+
+/* ---------- the limits, read from the vector paths of Figures 2 and 3 ---------- */
+const M=[.001,.01,.1,.2,.3,.5,1,2,5,10,20,50,100], z=(a,m=M)=>m.map((x,i)=>[x,a[i]]);
+const S=[
+ {n:'Tau',y:[4,8],p:z([3.38e4,6.73e4,1.05e5,4.17e5,1.55e6,3.58e6,7.66e6,3.3e6,9.97e5,3.74e7,5.73e7],[.12,...M.slice(3)]),
+  w:[[4.63,1e4],[5.45,3.64e4],[6.41,1.33e5],[7.54,4.82e5],[8.66,1.49e6],[9.47,3.41e6],[10.6,9.59e6],[11.7,1.7e7],[13.3,2.24e7],[16.8,2.96e7],[27.9,4.36e7],[51.1,6.3e7],[100,9.1e7]],
+  s:'Above about 0.1 eV, this is the most stringent limit to date on the tau coupling. For masses below 0.12 eV, the data give no meaningful limit.'},
+ {n:'Muon',y:[6,8],p:z([3.1e6,3.25e6,6.68e6,1.07e7,1.44e7,1.69e7,2.11e7,2.45e7,2.74e7,2.63e7,1.95e7,2.22e7,3.42e7]),d:5.5e6,o:[[1.2e7,'Supernova 1987A']],
+  w:[[1.96,1e6],[2.14,2.04e6],[2.3,3.05e6],[2.55,4.26e6],[2.98,5.57e6],[3.82,7.34e6],[5.65,1e7],[10.2,1.47e7],[20.4,2.16e7],[60.8,3.83e7],[100,4.95e7]],
+  s:'The microwave background and galaxies overtake the limit from supernova 1987A for masses between 0.2 and 0.3 eV.'},
+ {n:'Electron',y:[5.7,8],p:z([1.55e6,1.54e6,1.83e6,2.28e6,3.29e6,3.27e6,4.43e6,5.1e6,5.86e6,5.53e6,5.45e6,3.56e6,5.31e6]),d:1.17e6,
+  w:[[2.2,5e5],[2.68,1e6],[3.66,1.25e6],[5.54,1.62e6],[10.5,2.32e6],[29.1,3.96e6],[74.8,6.39e6],[100,7.4e6]],
+  s:'White dwarf stars do much better here. Their limit, about 2 × 10<sup>9</sup> GeV, is far above the top of this chart.'},
+ {n:'Tau to muon or electron',y:[4.699,9],p:z([2.09e5,1.14e6,4.31e6,7.17e7,1.84e8,2.61e8,2.98e8,2.5e8,1.38e8,3.3e8,4.79e8],[.12,...M.slice(3)]),d:1.45e5,o:[[4.6e6,'Belle II, tau to electron'],[3.6e6,'']],
+  w:[[2.81,5e4],[2.94,9.33e4],[3.22,3.67e5],[3.52,1.45e6],[4.01,5.69e6],[4.94,2.24e7],[6.79,8.81e7],[10.1,1.75e8],[26.1,3.47e8],[100,7.2e8]],
+  s:'An axion could let a tau turn into a muon or an electron. Above about 0.3 eV, cosmology limits this more strongly than the Belle II collider experiment.'},
+ {n:'Muon to electron',y:[7,9],p:z([7.93e7,7.48e7,1.15e8,1.39e8,1.53e8,1.97e8,2.49e8,2.76e8,3.18e8,3.14e8,2.38e8,2.53e8,3.9e8]),d:8.08e7,o:[[5e8,'Muon decay experiments']],
+  w:[[1.71,1e7],[1.77,2.85e7],[1.85,4.03e7],[2.04,5.1e7],[2.39,6.27e7],[3.24,8.28e7],[5.13,1.14e8],[8.78,1.56e8],[21,2.5e8],[41,3.54e8],[100,5.6e8]],
+  s:'Experiments with muon decays set the stronger limit across the whole range shown here.'}
+];
+const sup=n=>String(n).replace(/./g,c=>({'-':'⁻'}[c]||'⁰¹²³⁴⁵⁶⁷⁸⁹'[c]));
+let cur=0;
+$('pick').innerHTML=S.map((s,i)=>`<button type="button" data-i="${i}">${s.n}</button>`).join('');
+$('pick').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=+b.dataset.i;plot()}});
+function plot(){
+  const s=S[cur],el=$('plot'),w=el.clientWidth||900,sm=w<620,h=sm?380:Math.min(520,w*.44),L=sm?44:64,R=2,T=42,B=52;
+  for(const b of $('pick').children)b.setAttribute('aria-pressed',+b.dataset.i===cur);
+  $('says').innerHTML=s.s;
+  const X=m=>L+(Math.log10(m)+3)/5*(w-L-R),Y=v=>T+(s.y[1]-Math.log10(v))/(s.y[1]-s.y[0])*(h-T-B),base=h-B;
+  const path=a=>a.map((q,i)=>(i?'L':'M')+X(q[0]).toFixed(1)+' '+Y(q[1]).toFixed(1)).join('');
+  const first=s.p[0][0],lastp=s.p[s.p.length-1][0];
+  let o=`<defs><pattern id="ht" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="var(--ink)" stroke-width="1.3" opacity=".55"/></pattern><clipPath id="cp"><rect x="${L}" y="${T}" width="${w-L-R}" height="${base-T}"/></clipPath></defs>`;
+  o+=`<g clip-path="url(#cp)"><path d="${path(s.p)}L${X(lastp)} ${base}L${X(first)} ${base}Z" fill="var(--field)"/><path d="${path(s.w)}L${X(100)} ${base}Z" fill="url(#ht)"/></g>`;
+  for(let k=Math.ceil(s.y[0]);k<=s.y[1];k++)o+=`<text x="${L-10}" y="${Y(10**k)+5}" text-anchor="end">10<tspan dy="-6" style="font-size:13px">${k}</tspan></text><line x1="${L-5}" x2="${L}" y1="${Y(10**k)}" y2="${Y(10**k)}" stroke="var(--ink)"/>`;
+  for(const m of[.001,.01,.1,1,10,100])o+=`<line x1="${X(m)}" x2="${X(m)}" y1="${base}" y2="${base+6}" stroke="var(--ink)"/><text x="${X(m)}" y="${base+23}" text-anchor="${m===100?'end':m===.001?'start':'middle'}">${m}</text>`;
+  o+=`<line x1="${L}" x2="${w-R}" y1="${base}" y2="${base}" stroke="var(--ink)" stroke-width="1.5"/><text class="b" x="${w-R}" y="${h-4}" text-anchor="end">Axion mass (eV)</text><text class="b" x="0" y="14"><tspan font-style="italic">f</tspan> / |<tspan font-style="italic">C</tspan>| (GeV)</text>`;
+  const lbl=(x,y,t,c='',a='start')=>`<text class="halo ${c}" x="${x}" y="${y}" text-anchor="${a}">${t}</text>`;
+  if(s.d)o+=`<line x1="${L}" x2="${w-R}" y1="${Y(s.d)}" y2="${Y(s.d)}" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="2 6" stroke-linecap="round"/>`;
+  for(const q of s.o||[])o+=`<line x1="${L}" x2="${w-R}" y1="${Y(q[0])}" y2="${Y(q[0])}" stroke="var(--ink)" stroke-width="1.6"/>`+(q[1]?lbl(L+8,Y(q[0])-9,q[1]):'');
+  o+=`<path d="${path(s.p)}" fill="none" stroke="var(--hot)" stroke-width="3.5" stroke-linejoin="round"/>`+s.p.map(q=>`<circle cx="${X(q[0])}" cy="${Y(q[1])}" r="${sm?3.5:5}" fill="var(--paper)" stroke="var(--hot)" stroke-width="2.5"><title>${q[0]} eV: ${(q[1]/10**Math.floor(Math.log10(q[1]))).toFixed(1)} × 10${sup(Math.floor(Math.log10(q[1])))} GeV</title></circle>`).join('');
+  const D=[0,[.0012,-1],[.0012,1],[.0012,-1],[.0012,1]][cur];
+  if(s.d)o+=`<text x="${L+8}" y="${Y(s.d)+(D[1]<0?-9:21)}"${D[1]>0?' style="fill:var(--onfield)"':' class="halo"'}>${sm?'If mass is ignored':'Limit if the axion mass is ignored'}</text>`;
+  o+=`<text class="b" x="${X([1.3,.35,.35,1.05,.35][cur])}" y="${base-16}" style="fill:var(--onfield)">Ruled out</text>`;
+  const c=[[1,1.55e6],[.9,2.1e7],[1.5,4.9e6],[.9,1.84e8],[.7,2.2e8]][cur];
+  o+=lbl(X(c[0])-10,Y(c[1])-16,'Planck + DESI','b','end');
+  el.setAttribute('viewBox',`0 0 ${w} ${h}`);el.style.height=h+'px';el.innerHTML=o;
+}
+plot();
+let pw=0;const plotRO=new ResizeObserver(()=>{const w=$('plot').clientWidth;if(w!==pw){pw=w;plot()}});plotRO.observe($('plot'));
+
+$('cite').addEventListener('click',async()=>{
+  const b=$('bib');b.hidden=false;$('cite').setAttribute('aria-expanded','true');$('cited').textContent='Shown below';
+  try{await navigator.clipboard.writeText(b.textContent);$('cited').textContent='Copied'}catch{}
+});
+}
+</script>
+</body>
+</html>
