@@ -1,0 +1,27 @@
+# Talks and posters, newest first.
+# To add one, copy a block of lines, paste it at the top of the list and change it.
+# "link" is optional: delete that line if there is no page to link to.
+# If a text contains a colon followed by a space, put "quotes" around it.
+
+- where: Tonale Winter School on Cosmology
+  place: Passo del Tonale, Italy
+  what: Poster
+  when: Nov 2026
+
+- where: COSMO-26
+  place: Leiden, Netherlands
+  what: Talk
+  when: Aug 2026
+  link: https://indico.global/event/15863/contributions/155828/
+
+- where: Elementary Particle Theory and Cosmology seminar
+  place: Warsaw, Poland
+  what: Seminar
+  when: May 2026
+  link: https://www.fuw.edu.pl/~misiak/Seminarium.TCEiK.2025-26/260521.pdf
+
+- where: Axions in Japan
+  place: Kashiwa, Japan
+  what: Talk
+  when: Nov 2025
+  link: https://indico.ipmu.jp/event/467/contributions/8859/contribution.pdf

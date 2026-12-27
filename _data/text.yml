@@ -1,0 +1,194 @@
+# All the words on the page, in the order they appear.
+#
+# How to edit: change the indented text under a name. Leave the names, such as
+# "introduction: |", as they are, and keep the spaces at the start of each line.
+# An empty line starts a new paragraph. Line breaks inside a paragraph don't matter.
+# *italics*, **bold** and [a link](https://example.org) work in the longer texts.
+# Lines that start with # are notes and don't show on the page.
+# A one-line text that contains a colon followed by a space needs "quotes" around it.
+
+introduction: |
+  PhD student in cosmology at the University of Warsaw. I study what the oldest light in
+  the universe can tell us about axions.
+
+# ------------------------------------------------------------ research
+
+research:
+  headline: |
+    Looking for axions that the early universe could have made
+  description: |
+    Axions are hypothetical light particles that appear in many extensions of the Standard
+    Model. If they interact with leptons, collisions and decays in the hot early universe
+    would have produced them, and they would have left a mark on the cosmic microwave
+    background and on the distribution of galaxies.
+
+    With Marcin Badziak, Maxim Laletin and Krzysztof Szafrański, I used Planck and DESI
+    data to limit how strong those interactions can be. Most earlier studies focused on
+    axions so light that they behave like radiation. We included the axion mass and solved
+    the full Boltzmann equations for how the axions' momenta are distributed. For masses
+    above 0.1 eV, the limits become substantially stronger.
+
+# ------------------------------------------------------------ the chart with five limits
+
+limits:
+  headline: |
+    Giving the axion a mass bends the limits
+
+  # Keep each step to about two sentences, so that the chart still fits on a laptop screen.
+  steps:
+    - title: Ignore the mass
+      text: |
+        The axion then only counts as extra radiation, so its limit is the same at every mass.
+        For the tau, that limit falls below this chart.
+    - title: Include it
+      text: |
+        Now the microwave background and galaxies can feel the mass. Above about 0.1 eV, the
+        limits become substantially stronger.
+    - title: Compare with labs and stars
+      text: |
+        For taus and muons, cosmology takes over as the mass grows. For electrons, and for
+        muons turning into electrons, others do better.
+
+  # About ten words each. Plain text only.
+  under_each_chart:
+    tau: |
+      Above 0.1 eV, the strongest limit to date
+    muon: |
+      Overtakes supernova 1987A between 0.2 and 0.3 eV
+    electron: |
+      White dwarf stars do far better
+    tau_to_muon_or_electron: |
+      Overtakes the Belle II collider experiment above 0.3 eV
+    muon_to_electron: |
+      Muon decay experiments do better throughout
+
+  note: |
+    95% C.L. lower limits on *f* / |*C*|, redrawn from Figures 2 and 3 of
+    [the paper](https://arxiv.org/abs/2511.14864). A larger *f* / |*C*| means a weaker
+    interaction, so everything below a line is ruled out. Each circle is one fit at a
+    fixed mass.
+
+# ------------------------------------------------------------ the paper
+
+paper:
+  title: |
+    Improved cosmological constraints on axion-lepton interactions
+  authors: |
+    Marcin Badziak, Adam Gomułka, Maxim Laletin and Krzysztof Szafrański. Physics of the
+    Dark Universe 52, 102335 (2026).
+  arxiv: "2511.14864"
+  journal: Phys. Dark Univ.
+  journal_link: https://doi.org/10.1016/j.dark.2026.102335
+  bibtex: |
+    @article{Badziak:2025mkt,
+      author        = {Badziak, Marcin and Gomu{\l}ka, Adam and Laletin, Maxim and Szafra{\'n}ski, Krzysztof},
+      title         = {Improved cosmological constraints on axion-lepton interactions},
+      journal       = {Phys. Dark Univ.},
+      volume        = {52},
+      pages         = {102335},
+      year          = {2026},
+      doi           = {10.1016/j.dark.2026.102335},
+      eprint        = {2511.14864},
+      archivePrefix = {arXiv}
+    }
+
+# ------------------------------------------------------------ talks (the list itself is in talks.yml)
+
+talks:
+  line_under_heading: |
+    All of these were about the axion-lepton paper.
+  schools: |
+    Schools attended: GGI Advanced School on Precision Cosmology and Dark Matter, Florence,
+    2025. ICTP Summer School on Particle Physics, Trieste, 2025.
+
+# ------------------------------------------------------------ teaching and contact
+
+teaching: |
+  This winter semester (2026/27) I teach classes in Electrodynamics at the Faculty of
+  Physics.
+
+contact:
+  email: Adam.Gomulka@fuw.edu.pl
+  address: |
+    Institute of Theoretical Physics
+    Faculty of Physics, University of Warsaw
+    ul. Pasteura 5, 02-093 Warsaw, Poland
+
+footer: |
+  About the picture: your browser draws the sky as a random field that follows the
+  lensed temperature spectrum of the standard cosmological model, computed with
+  [CLASS](https://github.com/lesgourg/class_public) for the
+  [Planck 2018](https://arxiv.org/abs/1807.06209) parameters. It is a simulation, not a
+  map of the real sky. The patch is 32° wide on a large screen. Further down the page,
+  the same ridge is cut into three pieces, each stretched to fit and showing finer spots
+  than the last.
+
+  About the axion: its effect and the Planck points are read from Figure 10 of
+  [the paper](https://arxiv.org/abs/2511.14864), for axions made in tau decays. There,
+  the other cosmological parameters are set to the best fit for each case. The figure
+  gives differences from the standard model, which are added here to the ridge above.
+
+# ------------------------------------------------------------ captions under the opening sky
+# Plain text only. The page fills in words in curly brackets, such as {mass}. You can
+# move them or leave them out, but don't rename them.
+
+opening_sky:
+  every_scale_title: |
+    Every angular scale at once.
+  every_scale: |
+    The ridge is the power spectrum of the cosmic microwave background, and the hills hold
+    a sky simulated from it. Drag to see one scale at a time.
+
+  one_scale_title: |
+    Only spots about {scale} across (multipole {multipole}).
+  one_scale: |
+    The higher the ridge, the stronger the hot and cold spots of that size. The full Moon
+    is about 0.5° wide.
+
+  axion_title: |
+    An axion of {mass} eV, made in tau decays.
+  axion_enlarged: |
+    The ridge and the sky show what it would change, enlarged 10 times.
+  axion_true_size: |
+    At true size the change is hard to see, so it takes precise data to look for it.
+  axion_link: |
+    See what the data rule out
+  axion_crossed_out: |
+    Crossed-out values did not fit the data well enough to be drawn in the paper.
+
+  axion_one_scale_title: |
+    Spots about {scale} across.
+  axion_lowers: |
+    At this scale the axion lowers the ridge by {change} µK², out of {height}.
+  axion_raises: |
+    At this scale the axion raises the ridge by {change} µK², out of {height}.
+
+# ------------------------------------------------------------ buttons and legends
+
+labels:
+  add_axion: Add an axion
+  remove_axion: Remove it
+  new_sky: Draw a new sky
+  show_every_scale: Show every scale
+  see_true_size: See true size
+  enlarge: Enlarge 10 times
+  key_standard_model: Standard model, no axion
+  key_axion_enlarged: With the axion, its effect drawn 10 times larger
+  key_axion_true_size: With the axion, at true size
+  key_planck_enlarged: Planck 2018 data, offsets also 10 times larger
+  key_planck_true_size: Planck 2018 data
+  legend_ruled_out: Ruled out by Planck and DESI
+  legend_mass_ignored: Limit with the mass ignored
+  legend_labs_and_stars: Labs and stars
+  legend_warm_dark_matter: Added by an approximate limit on warm dark matter
+  your_axion: Your axion
+  show_numbers: Show the numbers
+  cite_closed: Show BibTeX
+  cite_open: Shown below
+  cite_copied: Copied
+
+# ------------------------------------------------------------ what search engines show under the name
+
+search_description: |
+  Adam Gomułka, PhD student in cosmology at the University of Warsaw. Axions, the cosmic
+  microwave background and baryon acoustic oscillations.
