@@ -8,13 +8,13 @@
 # A one-line text that contains a colon followed by a space needs "quotes" around it.
 
 introduction: |
-  I am a PhD student in cosmology at the University of Warsaw. I study cosmology can tell us about different New Physics models, for example about axions.
+  I am a PhD student in cosmology at the University of Warsaw. I study what cosmology can tell us about different New Physics models, for example about axions. 
 
 # ------------------------------------------------------------ research
 
 research:
   headline: |
-    Axions in the early universe
+    The signals of axions produced in the early universe
   description: |
     Axions are hypothetical light particles that appear in many extensions of the Standard
     Model. If they interact with leptons, collisions and decays in the hot early universe
@@ -27,11 +27,13 @@ research:
     the full Boltzmann equations for how the axions' momenta are distributed. For masses
     above 0.1 eV, the limits become substantially stronger.
 
+    The rest of the page mostly focuses on one recent paper, but I have work in progress on other topics like Accelerated Dark Matter and axion production in late reheating scenarios, which I will also include here once they are published! 
+
 # ------------------------------------------------------------ the chart with five limits
 
 limits:
   headline: |
-    Giving the axion a mass stregthens the limits
+    Giving the axion a mass strengthens the limits
 
   # Keep each step to about two sentences, so that the chart still fits on a laptop screen.
   steps:
@@ -73,7 +75,7 @@ paper:
   title: |
     Improved cosmological constraints on axion-lepton interactions
   authors: |
-    Marcin Badziak, Adam Gomułka, Maxim Laletin and Krzysztof Szafrański. Physics of the
+    Marcin Badziak, **Adam Gomułka**, Maxim Laletin and Krzysztof Szafrański. Physics of the
     Dark Universe 52, 102335 (2026).
   arxiv: "2511.14864"
   journal: Phys. Dark Univ.
@@ -95,7 +97,7 @@ paper:
 
 talks:
   line_under_heading: |
-    All of these were about the axion-lepton paper.
+    All of these were about the results of the axion-lepton paper.
   schools: |
     Schools attended: Tonale Winter School on Cosmology, Passo del Tonale, 2026. GGI Advanced School on Precision Cosmology and Dark Matter, Florence,
     2025. ICTP Summer School on Particle Physics, Trieste, 2025.
@@ -104,7 +106,7 @@ talks:
 
 teaching: |
   This winter semester (2026/27) I teach classes in Electrodynamics at the Faculty of
-  Physics. Previosly I taught Classical Mechanics (winter 2025/26) and Electricity & Magnetism (Summer 2024/25). All at bachelor's level. 
+  Physics. Previously I taught Classical Mechanics (winter 2025/26) and Electricity & Magnetism (Summer 2024/25). All at bachelor's level. 
 
 contact:
   email: Adam.Gomulka@fuw.edu.pl
