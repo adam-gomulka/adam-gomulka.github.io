@@ -8,14 +8,13 @@
 # A one-line text that contains a colon followed by a space needs "quotes" around it.
 
 introduction: |
-  PhD student in cosmology at the University of Warsaw. I study what the oldest light in
-  the universe can tell us about axions.
+  I am a PhD student in cosmology at the University of Warsaw. I study cosmology can tell us about different New Physics models, for example about axions.
 
 # ------------------------------------------------------------ research
 
 research:
   headline: |
-    Looking for axions that the early universe could have made
+    Axions in the early universe
   description: |
     Axions are hypothetical light particles that appear in many extensions of the Standard
     Model. If they interact with leptons, collisions and decays in the hot early universe
@@ -32,7 +31,7 @@ research:
 
 limits:
   headline: |
-    Giving the axion a mass bends the limits
+    Giving the axion a mass stregthens the limits
 
   # Keep each step to about two sentences, so that the chart still fits on a laptop screen.
   steps:
@@ -98,14 +97,14 @@ talks:
   line_under_heading: |
     All of these were about the axion-lepton paper.
   schools: |
-    Schools attended: GGI Advanced School on Precision Cosmology and Dark Matter, Florence,
+    Schools attended: Tonale Winter School on Cosmology, Passo del Tonale, 2026. GGI Advanced School on Precision Cosmology and Dark Matter, Florence,
     2025. ICTP Summer School on Particle Physics, Trieste, 2025.
 
 # ------------------------------------------------------------ teaching and contact
 
 teaching: |
   This winter semester (2026/27) I teach classes in Electrodynamics at the Faculty of
-  Physics.
+  Physics. Previosly I taught Classical Mechanics (winter 2025/26) and Electricity & Magnetism (Summer 2024/25). All at bachelor's level. 
 
 contact:
   email: Adam.Gomulka@fuw.edu.pl
