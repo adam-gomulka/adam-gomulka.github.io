@@ -210,6 +210,8 @@ svg .q{fill:var(--soft)}
 .end p{max-width:52ch}
 .mail{display:inline-block;margin-top:20px;font:600 clamp(1.25rem,2.3vw,1.8rem)/1.2 var(--display);overflow-wrap:anywhere}
 address{font-style:normal;margin-top:18px}
+.links{list-style:none;display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:14px;padding:0}
+.links a{display:inline-block;padding:10px 0;font-weight:700}
 footer{background:var(--deep);color:var(--cream);padding:clamp(36px,5vw,60px) var(--gutter)}
 footer p{max-width:78ch;font-size:18px}
 footer a{text-decoration-color:var(--accent)}

@@ -33,7 +33,7 @@ research:
 
 limits:
   headline: |
-    Giving the axion a mass strengthens the limits
+    Giving the axion a mass bends the limits
 
   # Keep each step to about two sentences, so that the chart still fits on a laptop screen.
   steps:
@@ -114,6 +114,13 @@ contact:
     Institute of Theoretical Physics
     Faculty of Physics, University of Warsaw
     ul. Pasteura 5, 02-093 Warsaw, Poland
+  links:
+    - name: GitHub
+      address: https://github.com/adam-gomulka
+    - name: ORCID
+      address: https://orcid.org/0009-0004-8385-1544
+    - name: INSPIRE
+      address: https://inspirehep.net/authors/3085352
 
 footer: |
   About the picture: your browser draws the sky as a random field that follows the

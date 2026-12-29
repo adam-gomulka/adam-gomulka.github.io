@@ -110,7 +110,10 @@
     <h2>Contact</h2>
     <a class="mail" href="mailto:{{ site.data.text.contact.email }}">{{ site.data.text.contact.email }}</a>
     <address>{{ site.data.text.contact.address | strip | newline_to_br }}</address>
-  </div>
+{% if site.data.text.contact.links %}    <ul class="links">
+{% for link in site.data.text.contact.links %}      <li><a href="{{ link.address }}">{{ link.name }}</a></li>
+{% endfor %}    </ul>
+{% endif %}  </div>
 </div></section>
 </main>
 
