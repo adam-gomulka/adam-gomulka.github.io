@@ -1,7 +1,7 @@
 title: Adam Gomułka
 
 # Change false to true when Google and other search engines may list the page.
-show_in_search_engines: false
+show_in_search_engines: true
 
 # Settings for GitHub, no need to touch these.
 markdown: GFM
