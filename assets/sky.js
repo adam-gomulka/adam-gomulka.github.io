@@ -116,7 +116,7 @@ function words(){
     const c=at0(grid(ax.m+'_'+ax.f),band||220),n=Math.abs(c).toFixed(Math.abs(c)<10?1:0);
     $('read').textContent=band?say(CAP.axion_one_scale_title,{scale:t}):say(CAP.axion_title,{mass:ax.m});
     $('hint').textContent=band?say(c<0?CAP.axion_lowers:CAP.axion_raises,{change:n,height:Math.round(Dl(band))}):say(gain>1?CAP.axion_enlarged:CAP.axion_true_size)+' ';
-    if(!band){const a=document.createElement('a');a.href='#limits';a.textContent=say(CAP.axion_link);$('hint').append(a,'.'+(ax.m==='0.1'?'':' '+say(CAP.axion_crossed_out)))}
+    if(!band){const a=document.createElement('a');a.href='#limits';a.textContent=say(CAP.axion_link);a.addEventListener('click',e=>{if(window.showLimits){e.preventDefault();window.showLimits(2)}});$('hint').append(a,'.'+(ax.m==='0.1'?'':' '+say(CAP.axion_crossed_out)))}
   }else if(band){
     $('read').textContent=say(CAP.one_scale_title,{scale:t,multipole:Math.round(band)});
     $('hint').textContent=say(CAP.one_scale);

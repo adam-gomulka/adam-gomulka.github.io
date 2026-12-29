@@ -123,7 +123,8 @@ h1{font-size:clamp(3.3rem,7.4vw,6rem);line-height:.9;letter-spacing:-.03em}
 .mix{display:grid;grid-template-columns:auto auto;gap:8px 28px;flex:none;align-items:center}
 .mix fieldset{border:0;margin:0;padding:0;display:contents}
 .set{display:flex;align-items:center;gap:12px}
-.set b{white-space:nowrap;font-size:17.5px;min-width:102px}
+.set b{white-space:nowrap;font-size:17.5px;min-width:102px;line-height:1.15}
+.set b small{display:block;font-weight:400;font-size:13.5px;color:color-mix(in srgb,var(--cream) 80%,transparent)}
 .seg{display:flex}
 .dial .seg button{border-radius:0;margin-left:-1.5px;padding:0;min-width:48px}
 .dial .seg button:first-child{border-radius:22px 0 0 22px}.dial .seg button:last-child{border-radius:0 22px 22px 0}
@@ -232,7 +233,7 @@ footer p+p{margin-top:.8em}
   .open{height:clamp(500px,calc(100svh - 250px),640px)}
   .steps{grid-template-columns:minmax(0,1fr)}
   .mix{display:flex;flex-wrap:wrap;gap:12px 10px}
-  .set{flex-wrap:wrap;gap:4px 12px;width:100%}.set b{width:100%}.mix .acts{order:2}
+  .set{flex-wrap:wrap;gap:4px 12px;width:100%}.set b{width:100%}.set b small{display:inline;margin-left:8px}.mix .acts{order:2}
   .cut{height:190px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

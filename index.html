@@ -9,6 +9,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% unless site.show_in_search_engines %}<meta name="robots" content="noindex">
 {% endunless %}<meta name="description" content="{{ site.data.text.search_description | normalize_whitespace | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ site.title }}">
+<meta property="og:description" content="{{ site.data.text.search_description | normalize_whitespace | escape }}">
+<meta property="og:url" content="https://adam-gomulka.github.io/">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 27C9 27 11 4 16 4s4 15 7 15 2-5 4-5 2 13 5 13v5H0z' fill='%23d13412'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css?v={{ site.time | date: '%s' }}">
 </head>
@@ -38,8 +43,8 @@
       <div class="acts" id="acts"><button type="button" id="add">{{ site.data.text.labels.add_axion | markdownify | remove: '<p>' | remove: '</p>' | strip }}</button><button type="button" id="all" hidden>{{ site.data.text.labels.show_every_scale | markdownify | remove: '<p>' | remove: '</p>' | strip }}</button><button type="button" id="new">{{ site.data.text.labels.new_sky | markdownify | remove: '<p>' | remove: '</p>' | strip }}</button></div>
       <div class="mix" id="mix" hidden>
         <div class="set"><b id="lm">Mass in eV</b><div class="seg" id="ms" role="group" aria-labelledby="lm"></div></div>
-        <div class="acts"><button type="button" id="gain" aria-pressed="false">{{ site.data.text.labels.see_true_size | markdownify | remove: '<p>' | remove: '</p>' | strip }}</button></div>
-        <div class="set"><b id="lf"><i>f</i> / |<i>C</i>| in GeV</b><div class="seg" id="fs" role="group" aria-labelledby="lf"></div></div>
+        <div class="acts"><button type="button" id="gain">{{ site.data.text.labels.see_true_size | markdownify | remove: '<p>' | remove: '</p>' | strip }}</button></div>
+        <div class="set"><b id="lf"><i>f</i> / |<i>C</i>| in GeV<small>larger = weaker</small></b><div class="seg" id="fs" role="group" aria-labelledby="lf"></div></div>
         <div class="acts"><button type="button" id="off">{{ site.data.text.labels.remove_axion | markdownify | remove: '<p>' | remove: '</p>' | strip }}</button></div>
       </div>
     </div>

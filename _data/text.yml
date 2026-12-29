@@ -8,7 +8,7 @@
 # A one-line text that contains a colon followed by a space needs "quotes" around it.
 
 introduction: |
-  I am a PhD student in cosmology at the University of Warsaw. I study what cosmology can tell us about different New Physics models, for example about axions. 
+  I am a PhD student in cosmology at the University of Warsaw. I study what cosmology can tell us about physics beyond the Standard Model, such as axions.
 
 # ------------------------------------------------------------ research
 
@@ -27,7 +27,9 @@ research:
     the full Boltzmann equations for how the axions' momenta are distributed. For masses
     above 0.1 eV, the limits become substantially stronger.
 
-    The rest of the page mostly focuses on one recent paper, but I have work in progress on other topics like Accelerated Dark Matter and axion production in late reheating scenarios, which I will also include here once they are published! 
+    The rest of the page focuses on one recent paper. I am also working on other topics,
+    including Accelerated Dark Matter and axion production in late reheating scenarios,
+    which I will add here once they are published.
 
 # ------------------------------------------------------------ the chart with five limits
 
@@ -106,7 +108,7 @@ talks:
 
 teaching: |
   This winter semester (2026/27) I teach classes in Electrodynamics at the Faculty of
-  Physics. Previously I taught Classical Mechanics (winter 2025/26) and Electricity & Magnetism (Summer 2024/25). All at bachelor's level. 
+  Physics. Previously I taught Classical Mechanics (winter 2025/26) and Electricity & Magnetism (summer 2024/25). All at bachelor's level.
 
 contact:
   email: Adam.Gomulka@fuw.edu.pl
